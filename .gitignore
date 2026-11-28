@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local YouTube OAuth credentials (including copies in nested folders)
+yt_creds.json
